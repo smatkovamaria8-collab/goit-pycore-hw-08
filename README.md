@@ -1,3 +1,5 @@
+## CLI Contact Management Bot 
+
 The project aimed to develop a functional command-line assistant (CLI bot) for efficient contact and address book management. The application enables users to store, retrieve, and update essential client information, including names, phone numbers, and birthdays.
 
 Key project stages:
