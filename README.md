@@ -6,3 +6,5 @@ Key project stages:
 - designed object-oriented architecture by creating separate classes for handling different types of data;
 - implemented clean functions, with each one responsible for a specific operation (add, edit, remove, search);
 - structured the application logic with built-in error handling to prevent crashes.
+
+Technology used - Python
